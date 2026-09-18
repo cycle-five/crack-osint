@@ -12,7 +12,7 @@ homepage = "https://cracktun.es/"
 repository = "https://github.com/cycle-five/crack-osint"
 
 [dependencies]
-sha1 = "0.10"
+sha1 = "0.11"
 ipinfo = "3.5"
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
